@@ -84,9 +84,75 @@ body {
       100% 100%,
       100% 0%
     );
+    position: absolute;
+    inset: -1px;
+    z-index: 10;
+    display: block;
+    content: "";
+    border-radius: inherit;
   }
   .glass-border {
     border: 1px solid rgba(255, 255, 255, 0.125);
+  }
+
+  .shimmer-button {
+    position: relative;
+  }
+  .shimmer-button::before {
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    pointer-events: none;
+    content: "";
+    background: linear-gradient(
+        45deg,
+        transparent 25%,
+        var(--button-shine-color, theme(colors.white / 0.5)) 50%,
+        transparent 75%
+      )
+      125% 0 / 250% 250% no-repeat;
+    transition: background-position 0s ease;
+  }
+  .shimmer-button:hover::before {
+    background-position: -50% 0;
+    transition-duration: 1200ms;
+  }
+  .shimmer-button:focus-visible {
+    outline: 2px solid theme(colors.fin-cream);
+    outline-offset: 4px;
+  }
+
+  .resume-button {
+    --button-shine-color: theme(colors.fin-cream / 0.14);
+    background:
+      linear-gradient(
+          135deg,
+          color-mix(
+            in srgb,
+            theme(colors.fin-blue),
+            theme(colors.fin-cream) 18%
+          ),
+          color-mix(
+            in srgb,
+            theme(colors.fin-dark-blue),
+            theme(colors.fin-cream) 8%
+          )
+        )
+        padding-box,
+      linear-gradient(
+          315deg,
+          color-mix(
+            in srgb,
+            theme(colors.fin-dark-blue),
+            theme(colors.fin-cream) 19%
+          ),
+          color-mix(
+            in srgb,
+            theme(colors.fin-blue),
+            theme(colors.fin-cream) 34%
+          )
+        )
+        border-box;
   }
 }
 @keyframes colorChange {

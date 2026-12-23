@@ -1,18 +1,25 @@
-import { FileText, Mail, Phone, PhoneCall } from "lucide-react";
+import { FileText, Mail, Phone } from "lucide-react";
 
 export default function ContactLinks() {
   return (
-    <div className="w-full relative">
-      <h2 className="mt-auto text-center self-center text-white/100 font-normal px-2 z-10">Details</h2>
-      <div className="flex -top-1 absolute w-full pointer-events-none ">
-        <div className="shrink-0 block mt-2 bg-gradient-to-r from-white/20 via-white/50 to-white/50 flex-grow h-px rounded-full self-center" />
-        <h2 className="mt-auto text-center self-center text-white font-normal px-4 text-transparent invisible">Details</h2>
-        <div className="shrink-0 block mt-2 bg-gradient-to-l from-white/20 via-white/50 to-white/50 flex-grow h-px rounded-full self-center" />
+    <div className="relative w-full">
+      <h2 className="z-10 mt-auto self-center px-2 text-center font-normal text-white/100">
+        Details
+      </h2>
+      <div className="pointer-events-none absolute -top-1 flex w-full">
+        <div className="mt-2 block h-px shrink-0 flex-grow self-center rounded-full bg-gradient-to-r from-white/20 via-white/50 to-white/50" />
+        <h2 className="invisible mt-auto self-center px-4 text-center font-normal text-transparent text-white">
+          Details
+        </h2>
+        <div className="mt-2 block h-px shrink-0 flex-grow self-center rounded-full bg-gradient-to-l from-white/20 via-white/50 to-white/50" />
       </div>
-      <ul className="lg:ml-1 mt-4 mb-8 flex items-center justify-center gap-4 w-full text-white/80" aria-label="Social media">
-        <li className="text-base shrink-0">
+      <ul
+        className="mb-8 mt-4 flex w-full items-center justify-center gap-4 text-white/80 lg:ml-1"
+        aria-label="Social media"
+      >
+        <li className="shrink-0 text-base">
           <a
-            className="block hover:text-white  transition-links"
+            className="block transition-links hover:text-white"
             href="https://www.linkedin.com/in/isaac-weymouth/"
             target="_blank"
             aria-label="LinkedIn (opens in a new tab)"
@@ -30,9 +37,9 @@ export default function ContactLinks() {
             </svg>
           </a>
         </li>
-        <li className="text-base shrink-0">
+        <li className="shrink-0 text-base">
           <a
-            className="block hover:text-white  transition-links"
+            className="block transition-links hover:text-white"
             href="mailto:isweymouth@gmail.com"
             aria-label="Email"
             title="Email"
@@ -41,9 +48,9 @@ export default function ContactLinks() {
             <Mail />
           </a>
         </li>
-        <li className="text-base shrink-0">
+        <li className="shrink-0 text-base">
           <a
-            className="block hover:text-white  transition-links"
+            className="block transition-links hover:text-white"
             href="tel:2075777318"
             aria-label="Phone"
             title="Phone"
@@ -52,9 +59,9 @@ export default function ContactLinks() {
             <Phone />
           </a>
         </li>
-        <li className="text-base shrink-0">
+        <li className="shrink-0 text-base">
           <a
-            className="block hover:text-white  transition-links"
+            className="block transition-links hover:text-white"
             href="/Resume-Isaac-Weymouth.pdf"
             target="_blank"
             aria-label="Resume (opens in a new tab)"
@@ -64,9 +71,9 @@ export default function ContactLinks() {
             <FileText />
           </a>
         </li>
-        <li className="text-base shrink-0">
+        <li className="shrink-0 text-base">
           <a
-            className="block hover:text-white  transition-links"
+            className="block transition-links hover:text-white"
             href="https://github.com/weytools"
             target="_blank"
             aria-label="GitHub (opens in a new tab)"
@@ -84,7 +91,6 @@ export default function ContactLinks() {
             </svg>
           </a>
         </li>
-
       </ul>
     </div>
   );
